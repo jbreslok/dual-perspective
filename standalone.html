@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Dual-Perspective Archive</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="archive-shell">
+      <header class="archive-header">
+        <div class="archive-header__left">
+          <h1>The Dual-Perspective Archive</h1>
+        </div>
+        <a class="archive-header__sources" href="#sources">Sources</a>
+      </header>
+
+      <aside class="timeline-spine" aria-live="polite" aria-label="Active timeline event">
+        <div class="timeline-spine__line" aria-hidden="true"></div>
+        <div class="timeline-spine__card">
+          <span id="active-card-year">1915-1917</span>
+          <strong id="active-title">The Conflicting Promises</strong>
+          <i aria-hidden="true"></i>
+        </div>
+      </aside>
+
+      <div class="archive-columns" aria-hidden="true">
+        <span>Zionist / Israeli Historical Narrative</span>
+        <span>Arab / Palestinian Historical Narrative</span>
+      </div>
+
+      <div class="timeline" id="timeline"></div>
+
+      <section class="sources-anchor" id="sources" aria-label="Sources">
+        <h2>Sources</h2>
+        <p>Source list coming soon.</p>
+      </section>
+    </main>
+
+    <div id="lightbox-root"></div>
+    <script type="module" src="./standalone.js"></script>
+  </body>
+</html>
