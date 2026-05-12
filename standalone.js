@@ -99,7 +99,6 @@ events.forEach((event, index) => {
   marker.append(makeElement('span', '', event.yearLabel));
 
   const title = makeElement('div', 'event-row__title');
-  title.append(makeElement('p', '', event.yearLabel));
   const heading = makeElement('h2', '', event.eventTitle);
   heading.id = `${section.id}-title`;
   title.append(heading);

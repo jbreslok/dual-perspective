@@ -1,22 +1,51 @@
 # The Dual-Perspective Archive
 
-A React + Vite single-page archive with paired Israeli and Palestinian historical narratives, a centered sticky timeline spine, synchronized event rows, responsive image framing, and a full-screen source-image lightbox.
+A static single-page archive with paired Israeli and Palestinian historical narratives, a centered timeline spine, synchronized event rows, responsive source images, and a full-screen lightbox.
 
-## Run
+## Local Preview
 
-```bash
-npm install
-npm run dev
+The GitHub Pages entrypoint is `index.html`. To preview locally with the included static server:
+
+```powershell
+node server.mjs
 ```
 
-## Build
+Then open:
+
+```text
+http://127.0.0.1:4173
+```
+
+## Deploy To GitHub Pages
+
+Run this from the project root in a terminal where Git is installed and authenticated with GitHub over SSH:
+
+```powershell
+.\deploy-pages.ps1
+```
+
+Or from Git Bash, WSL, macOS, or Linux:
 
 ```bash
-npm run build
+./deploy-pages.sh
+```
+
+GitHub Pages should be configured as:
+
+```text
+Source: Deploy from a branch
+Branch: main
+Folder: / (root)
+```
+
+The published site URL is:
+
+```text
+https://jbreslok.github.io/dual-perspective/
 ```
 
 ## Notes
 
-- The app uses a single document scroll source, so the left and right narratives stay synchronized by layout rather than by competing scroll containers.
-- The timeline data lives in `src/events.js`.
-- Source images load from the Wikimedia URLs provided in the project brief.
+- `index.html` is the static GitHub Pages entrypoint.
+- `standalone.js` renders the timeline from `src/events.js`.
+- Images use relative paths under `images/` so they work under the `/dual-perspective/` GitHub Pages subpath.
